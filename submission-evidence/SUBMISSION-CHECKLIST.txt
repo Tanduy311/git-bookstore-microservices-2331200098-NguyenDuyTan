@@ -1,0 +1,34 @@
+Lab 5 submission evidence checklist
+
+Default web login used for screenshots:
+Username: admin
+Password: admin
+
+[OK] Docker Desktop screenshot showing bookstore-microservices containers running:
+     00-docker-desktop-all-running-services-zoomed.png
+
+[OK] Web app screenshot after successful login at http://localhost:8000:
+     01-login-success.png
+
+[OK] Web app screenshot after successful product creation:
+     02-product-created.png
+
+[OK] Web app screenshot after successful order creation:
+     03-order-created.png
+
+[OK] RabbitMQ Management screenshot showing the order.created queue:
+     04-rabbitmq-queue.png
+
+[OK] Terminal/log evidence showing order-service published ORDER_CREATED events:
+     05-terminal-order-service-rabbitmq-log.png
+     05-order-service-rabbitmq-log.txt
+
+[OK] RabbitMQ queue command evidence:
+     06-rabbitmq-queues.txt
+
+Pending personal submission step:
+Create the GitHub repository named:
+git-bookstore-microservices-<StudentID>-<FullName>
+
+Then run from C:\Users\Admin\Documents\Lab5:
+python clean_and_push.py --dir bookstore-microservices --repo https://github.com/<your-username>/git-bookstore-microservices-<StudentID>-<FullName>.git

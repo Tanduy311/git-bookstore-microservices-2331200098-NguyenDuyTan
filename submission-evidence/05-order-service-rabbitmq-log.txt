@@ -1,0 +1,3 @@
+﻿order-service-1  | Order Service running on 8003
+order-service-1  | Connected to RabbitMQ
+order-service-1  | Published ORDER_CREATED event to RabbitMQ: {"event":"ORDER_CREATED","orderId":5,"productId":5,"productTitle":"Admin Evidence Book 20260526154415","quantity":2,"status":"PENDING","createdAt":"2026-05-26T15:44:18.265Z"}
